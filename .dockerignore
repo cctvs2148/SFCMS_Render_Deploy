@@ -1,0 +1,10 @@
+.git
+.gitignore
+.env
+.env.*
+essl.local.php
+essl.local.*.php
+*.sql
+*.sql.gz
+*.zip
+README_PRIVATE*
